@@ -1,0 +1,47 @@
+{
+    "displayName": "Attack",
+    "fluxCapacitors": 0,
+    "fluxVents": 15,
+    "goalVariant": true,
+    "hullId": "venture_pather",
+    "hullMods": [
+        "missleracks",
+        "shield_shunt",
+        "heavyarmor",
+        "blast_doors"
+    ],
+    "permaMods": [],
+    "sMods": [],
+    "variantId": "venture_pather_Attack",
+    "weaponGroups": [
+            {
+                "autofire": false,
+                "mode": "ALTERNATING",
+                "weapons": {
+                    "WS 005": "jackhammer",
+                    "WS 006": "jackhammer"
+                }
+            },
+            {
+                "autofire": false,
+                "mode": "ALTERNATING",
+                "weapons": {
+                    "WS 004": "hammer",
+                    "WS 007": "hammer"
+                }
+            },
+            {
+                "autofire": true,
+                "mode": "LINKED",
+                "weapons": {"WS 002": "miningblaster"}
+            },
+            {
+                "autofire": true,
+                "mode": "LINKED",
+                "weapons": {
+                    "WS 001": "arbalest",
+                    "WS 003": "arbalest"
+                }
+            }
+        ]
+    }

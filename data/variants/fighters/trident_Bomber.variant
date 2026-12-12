@@ -1,0 +1,31 @@
+{
+	"quality":1,
+	"displayName":"Torpedo Bomber",
+	"hullId":"trident",
+	"variantId":"trident_Bomber",
+	"fluxVents":0,
+	"fluxCapacitors":0,
+	"hullMods":[], # array of strings
+	
+	# mode is either LINKED or ALTERNATING
+	# slot ids (WS ***) must match what's in the .ship file
+	"weaponGroups":[
+		{"mode":"ALTERNATING",
+		 "weapons":{
+		 			#"WS 001":"pdlaser",
+					#"WS 002":"pdlaser",
+					#"WS 003":"pdlaser",
+		 		   },
+		},
+		{"mode":"ALTERNATING",
+		 "weapons":{
+		 			"WS 004":"atropos_fighter",
+		 			"WS 005":"atropos_fighter",
+		 		   },
+		},
+		{"mode":"ALTERNATING",
+		 "weapons":{
+		 		   },
+		},
+	],
+}

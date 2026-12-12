@@ -1,0 +1,25 @@
+{
+	"quality":0.75,
+	"displayName":"Heavy Interceptor",
+	"hullId":"gladius",
+	"variantId":"gladius_Fighter",
+	"fluxVents":0,
+	"fluxCapacitors":0,
+	"mods":["turretgyros"], # array of strings
+	
+	# mode is either LINKED or ALTERNATING
+	# slot ids (WS ***) must match what's in the .ship file
+	"weaponGroups":[
+		{"mode":"LINKED",
+		 "weapons":{
+		 			"WS 001":"arbalest",
+		 			#"WS 002":"lightac",
+		 		   },
+		},
+		{"mode":"LINKED",
+		 "weapons":{
+		 			"WS 003":"pdburst_fighter",
+		 		   },
+		},
+	],
+}

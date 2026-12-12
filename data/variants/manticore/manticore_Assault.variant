@@ -1,0 +1,37 @@
+{
+    "displayName": "Assault",
+    "fluxCapacitors": 8,
+    "fluxVents": 20,
+    "hullId": "manticore_pirates",
+    "hullMods": [
+        "dedicated_targeting_core",
+        "missleracks"
+    ],
+    "permaMods": [],
+    "sMods": [],
+    "variantId": "manticore_Assault",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {"WS 000": "hellbore"}
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 004": "jackhammer",
+                "WS 005": "jackhammer"
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 001": "lightneedler",
+                "WS 002": "lightneedler",
+                "WS 003": "lightneedler"
+            }
+        }
+    ]
+}

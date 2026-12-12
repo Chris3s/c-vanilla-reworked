@@ -1,0 +1,34 @@
+{
+	"quality":1,
+	"displayName":"Heavy Interceptor",
+	"hullId":"thunder",
+	"variantId":"thunder_Fighter",
+	"fluxVents":0,
+	"fluxCapacitors":0,
+	"mods":["insulatedengine", "no_weapon_flux"], # array of strings
+	
+	# mode is either LINKED or ALTERNATING
+	# slot ids (WS ***) must match what's in the .ship file
+	"weaponGroups":[
+		{"mode":"LINKED",
+		 "weapons":{
+		 			"WS 001":"heatseeker",
+		 		   },
+		},
+		{"mode":"LINKED",
+		 "weapons":{
+		 			"WS 002":"miningblaster_bomber",
+		 		   },
+		},
+		{"mode":"LINKED",
+		 "weapons":{
+		 			"WS 003":"fragbomb",
+		 		   },
+		},
+		{"mode":"LINKED",
+         "weapons":{
+        		 	"WS 004":"lightdualmg",
+        		 	},
+        },
+	],
+}

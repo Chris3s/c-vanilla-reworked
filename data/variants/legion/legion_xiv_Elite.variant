@@ -1,0 +1,64 @@
+{
+    "displayName": "Elite",
+    "fluxCapacitors": 24,
+    "fluxVents": 50,
+    "goalVariant": true,
+    "hullId": "legion_xiv",
+    "hullMods": [
+        "missleracks",
+        "dedicated_targeting_core",
+        "eccm",
+        "armoredweapons",
+        "fluxbreakers"
+    ],
+    "permaMods": [],
+    "sMods": [],
+    "variantId": "legion_xiv_Elite",
+   "weaponGroups": [
+           {
+               "autofire": true,
+               "mode": "LINKED",
+               "weapons": {
+                   "WS 004": "heavyac",
+                   "WS 005": "heavyac",
+                   "WS 007": "heavyac",
+                   "WS 020": "railgun",
+                   "WS 021": "railgun"
+               }
+           },
+           {
+               "autofire": false,
+               "mode": "ALTERNATING",
+               "weapons": {
+                   "WS 000": "hammerrack",
+                   "WS 001": "hammerrack"
+               }
+           },
+           {
+               "autofire": true,
+               "mode": "ALTERNATING",
+               "weapons": {
+                   "WS 014": "swarmer",
+                   "WS 015": "swarmer",
+                   "WS 018": "swarmer",
+                   "WS 019": "swarmer"
+               }
+           },
+           {
+               "autofire": true,
+               "mode": "LINKED",
+               "weapons": {
+                   "WS 002": "dualflak",
+                   "WS 003": "dualflak",
+                   "WS 008": "vulcan",
+                   "WS 009": "vulcan"
+               }
+           }
+       ],
+       "wings": [
+           "broadsword_wing",
+           "broadsword_wing",
+           "warthog_wing",
+           "warthog_wing"
+       ]
+   }

@@ -1,0 +1,50 @@
+{
+    "displayName": "Pirate",
+    "fluxCapacitors": 2,
+    "fluxVents": 5,
+    "goalVariant": true,
+    "hullId": "venture_p",
+    "hullMods": [
+        "targetingunit",
+        "missleracks"
+    ],
+    "permaMods": [],
+    "sMods": [],
+    "variantId": "venture_p_Pirate",
+    "weaponGroups": [
+           {
+               "autofire": false,
+               "mode": "LINKED",
+               "weapons": {"WS 009": "hurricane"}
+           },
+           {
+               "autofire": false,
+               "mode": "ALTERNATING",
+               "weapons": {
+                   "WS 005": "gazerpod",
+                   "WS 006": "gazerpod"
+               }
+           },
+           {
+               "autofire": false,
+               "mode": "ALTERNATING",
+               "weapons": {
+                   "WS 004": "harpoon",
+                   "WS 007": "harpoon"
+               }
+           },
+           {
+               "autofire": true,
+               "mode": "LINKED",
+               "weapons": {"WS 002": "gravitonbeam"}
+           },
+           {
+               "autofire": true,
+               "mode": "LINKED",
+               "weapons": {
+                   "WS 001": "flak",
+                   "WS 003": "flak"
+               }
+           }
+       ]
+   }

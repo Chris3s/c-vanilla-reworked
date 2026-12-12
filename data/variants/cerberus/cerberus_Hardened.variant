@@ -1,0 +1,37 @@
+{
+    "displayName": "EMP Hardened",
+    "fluxCapacitors": 8,
+    "fluxVents": 9,
+    "hullId": "cerberus",
+    "hullMods": [
+        "fluxbreakers",
+        "insulatedengine",
+        "frontshield",
+        "hardenedshieldemitter",
+        "stabilizedshieldemitter",
+        "targetingunit"
+    ],
+    "permaMods": [],
+    "sMods": [],
+    "variantId": "cerberus_Hardened",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {"WS 004": "arbalest"}
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {"WS 003": "lightmortar"}
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 001": "lightmg",
+                "WS 002": "lightmg"
+            }
+        }
+    ]
+}

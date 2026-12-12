@@ -1,0 +1,24 @@
+{
+  "variantId": "hermes_Standard",
+  "hullId": "hermes",
+  "displayName": "Standard",
+  "goalVariant": true,
+  "fluxCapacitors": 9,
+  "fluxVents": 9,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "lightmg",
+        "WS 002": "lightmg",
+        "WS 003": "lightmg"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": []
+}
