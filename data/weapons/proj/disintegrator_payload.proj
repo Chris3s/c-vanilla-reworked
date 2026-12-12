@@ -1,0 +1,31 @@
+{
+	"id":"disintegrator_payload",
+	"specClass":"missile",
+	"missileType":"ROCKET",
+	"sprite":"",
+	"size":[4,6],
+	"center":[2,3],
+	"collisionRadius":30,
+	"collisionClass":"NONE",
+	"explosionColor":[161,144,48,255],
+	"explosionRadius":0,
+	"renderTargetIndicator":false,
+	"noCollisionWhileFading":true,
+	"useHitGlowWhenDealingDamage":false,
+	"useHitGlowWhenDestroyed":true,
+	"dudProbabilityOnFlameout":0,
+	"fizzleOnReachingWeaponRange":false,
+	"armingTime":0,
+	"flameoutTime":0.5,
+	"noEngineGlowTime":0.5,
+	"fadeTime":0.5,
+	"glowColor":[161,144,48,127],
+	"glowRadius":0,
+	"engineSpec":{
+		"turnAcc":500,
+		"turnRate":100,
+		"acc":30,
+		"dec":30,
+		"maxSpeed":100
+	}
+}

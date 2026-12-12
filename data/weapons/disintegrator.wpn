@@ -1,0 +1,30 @@
+{
+	"id":"disintegrator",
+	"beamEffect":"data.scripts.weapons.DisintegratorBeamEffect",
+	"specClass":"beam",
+	"type":"ENERGY",
+	"size":"MEDIUM",
+	"collisionClass":"RAY_FIGHTER",
+    "collisionClassByFighter":"RAY_FIGHTER",
+	"turretSprite":"graphics/weapons/disintegrator_turret_base.png",
+	"turretGlowSprite":"graphics/weapons/disintegrator_turret_glow.png",
+	"hardpointSprite":"graphics/weapons/disintegrator_hardpoint_base.png",
+	"hardpointGlowSprite":"graphics/weapons/disintegrator_hardpoint_glow.png",
+
+    "fringeColor":[210, 220, 60, 255],     # Bright acid lime/yellow—punches through additive blending
+	"coreColor":[220, 215, 160, 200],      # Your preferred inner beam core
+	"glowColor":[210, 220, 60, 255],       # Bright acid muzzle glow
+	"width":10.0,
+	"textureType":ROUGH,
+	"textureScrollSpeed":64.0,
+	"pixelsPerTexel":2.0,
+
+	"hitGlowRadius":35.0,
+
+	"turretOffsets":[15, 0, 15, 0, 15, 0],
+	"turretAngleOffsets":[4, -4, 0],
+	"hardpointOffsets":[20, 0, 20, 0, 20, 0],
+	"hardpointAngleOffsets":[4, -4, 0],
+	"animationType":"GLOW",
+    "loopSound":"disintegrator_armor_decay_loop"
+}

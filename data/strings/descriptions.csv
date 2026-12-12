@@ -1,0 +1,10 @@
+id,type,text1,text2,text3,text4,text5,notes
+breach,WEAPON,"A lightly built missile tipped with a small, specialized anti-armor warhead. Initially guided by the launching ship's targeting system, it drifts forward in a wide, sweeping weave while its onboard seeker scans for a target.",,,,,
+breachpod,WEAPON,"A lightly built missile tipped with a small, specialized anti-armor warhead. Initially guided by the launching ship's targeting system, it drifts forward in a wide, sweeping weave while its onboard seeker scans for a target.",,,,,
+atroposlauncher,WEAPON,"Advanced, guided torpedoes loaded into a modified civilian rack-cycler. The payload is smaller than usual to make room for the advanced guidance package and maneuvering system's reaction mass.
+
+The Atropos torpedo is a large guided torpedo with an extended range. The AM-catalyzed nuclear warhead typically used in torpedo warheads is missing here as baryonic interference from the detonator would foul the guidance systems. It is replaced by a smaller, yet still potent chemical charge.
+
+This particular three-shot mount earned its name when some clever spacer figured out how to modify the civilian rack-cycler into a hull-jarring one-two-three salvo. The modification spread through the Sector seemingly overnight.",,,,,
+defendershield,SHIP_SYSTEM,"Redirects most power from the weapon systems to shields, greatly increasing the efficiency at which damage is absorbed. This process generates hard flux at a steady rate even if the shields are not taking any fire.",Defensive,"Reduces the damage taken by shields to a minimum, but generates hard flux while active.",,The ship's weapons deal and shields take {{67%}} reduced damage. Weapons deal {{100%}} increased damage to missiles and fighters.,
+damper,SHIP_SYSTEM,Briefly activates an energy field that mitigates incoming damage at the cost of weakening weapons and disabling shields.,Defensive,Briefly activates an energy field that mitigates incoming damage at the cost of disabling weapons and shields.,,"Reduces all damage taken, rate-of-fire, beam weapon damage and maneuverability by {{75}}/{{67}}/{{50}}/{{33}}%% depending on hull size.",

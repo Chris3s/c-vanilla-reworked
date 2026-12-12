@@ -1,0 +1,17 @@
+{
+	"specClass":"projectile",
+	"id":"disintegrator_payload",
+	"type":"ENERGY",
+	"size":"SMALL",
+	"turretSprite":"graphics/fx/empty.png",
+	"hardpointSprite":"graphics/fx/empty.png",
+	"turretGlowSprite":"graphics/fx/empty.png",
+	"hardpointGlowSprite":"graphics/fx/empty.png",
+	"turretOffsets":[0, 0],
+	"turretAngleOffsets":[0],
+	"hardpointOffsets":[0, 0],
+	"hardpointAngleOffsets":[0],
+	"barrelMode":"ALTERNATING",
+	"animationType":"NONE",
+	"projectileSpecId":"disintegrator_payload"
+}

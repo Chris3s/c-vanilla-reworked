@@ -1,0 +1,23 @@
+{
+	"id":"displacer",
+	"type":"ENGINE_MOD",
+	"aiType":"MANEUVERING_JETS",
+
+	"statsScript":"data.scripts.shipsystems.DisplacerStats",
+	
+	"weaponGlowColor":[100,165,255,0],
+	"weaponTypes":[ENERGY],
+	
+	"engineGlowColor":[100,165,255,125],
+    "engineGlowMaxBlend": 0.5,
+
+	"fadeActivationSoundOnChargedown":false,
+	"useSound":"system_phase_skimmer",
+	"outOfUsesSound":"gun_out_of_ammo",
+	
+	"aiHints":{
+		"activeSpeedIncrease":600,
+		"burstMovementPotential":300,
+		"averageSpeedIncrease":30,
+	}
+}

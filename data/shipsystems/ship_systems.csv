@@ -1,0 +1,23 @@
+name,id,flux/second,f/s (base rate),f/s (base cap),flux/use,f/u (base rate),f/u (base cap),cr/u,max uses,regen,charge up,active,down,cooldown,toggle,noDissipation,noHardDissipation,hardFlux,noFiring,noTurning,noStrafing,noAccel,noShield,noVent,isPhaseCloak,tags,icon
+Flare Launcher,flarelauncher,,,,,,,,5,0.05,,,,2,,,,,,,,,,,,defensive,graphics/icons/hullsys/flare_launcher.png
+Canister Flak,canister_flak,,,,,,,,3,0.05,,,,3,,,,,,,,,,,,defensive,graphics/icons/hullsys/canister_flak.png
+Decoy Flare Launcher,flarelauncher_fighter,,,,,,,,1,0.066,,,,5,,,,,,,,,,,,defensive,graphics/icons/hullsys/decoy_flare.png
+Decoy Flare Launcher (Single),flarelauncher_single,,,,,,,,1,0.066,,,,5,,,,,,,,,,,,defensive,graphics/icons/hullsys/flare_launcher.png
+Active Flare Launcher,flarelauncher_active,,,,,,0.1,,,,,,,8,,,,,,,,,,,,defensive,graphics/icons/hullsys/active_flare_launcher.png
+Quantum Disruptor,acausaldisruptor,,,,,,0.2,,,,0.5,,1,20,,,,,,,,,,,,,graphics/icons/hullsys/quantum_disruptor.png
+EMP Emitter,emp,1,,0.05,,,,,,,0.5,4,0.5,3,,,,,,,,,,,,"defensive, offensive",graphics/icons/hullsys/emp_emitter.png
+Burn Drive,burndrive,1,,,,,,,,,2,5,1,10,TRUE,,,,,TRUE,TRUE,TRUE,TRUE,,,movement,graphics/icons/hullsys/burn_drive.png
+Plasma Burn,microburn,1,,,,,,,2,0.16666,0.5,0.5,0.5,,,,,,TRUE,TRUE,,,,,,movement,graphics/icons/hullsys/plasma_burn.png
+Fast Missile Racks,fastmissileracks,,,,,,0.1,,2,0.1,1,0,0,2,,,,,,,,,,,,offensive,graphics/icons/hullsys/missile_racks.png
+Missile Autoforge,forgevats,,,,,,0.75,,,,1,0,19,240,,,,,,,,,,,,,graphics/icons/hullsys/missile_autoforge.png
+Damper Field,damper,,,0.04,,,,,3,0.083333,0.25,2.5,0.25,1,TRUE,,,,,,,,TRUE,,,"uses_damper_ai, defensive",graphics/icons/hullsys/damper_field.png
+Recall Device,recalldevice,,,,,,0.33,,2,0.025,0.5,,0.5,5,,,,,,,,,,,,,graphics/icons/hullsys/recall_device.png
+Orion Device,orion_device,,,,,,,,4,0.2,0,0.001,0,1,,,,,,,,,,,,movement,graphics/icons/hullsys/orion_drive.png
+Nova Burst,nova_burst,,,,,,,,2,0.1,0.5,0.001,0,1,,,,,,,,,,,,movement,graphics/icons/hullsys/nova_burst.png
+Phase Teleporter,phaseteleporter,,,,,,,,2,0.055,0.75,0,0.75,3,,,,,,,,,,,,movement,graphics/icons/hullsys/teleport.png
+Phase Skimmer,displacer,,,,,,,,3,0.125,0.25,0.2,0.25,0,,,TRUE,TRUE,TRUE,,,,,,TRUE,,graphics/icons/hullsys/displacer.png
+Degraded Phase Skimmer,displacer_degraded,,,,,,,,2,0.125,0.25,0.2,0.25,0,,TRUE,,TRUE,,,,,,,,,graphics/icons/hullsys/skimmer_degraded.png
+Targeting Feed,targetingfeed,,,,,,0.25,,,,0.5,10,0.5,5,,,,,,,,,,,,offensive,graphics/icons/hullsys/targeting_feed.png
+Phase Cloak,phasecloak,,,,,,,,,,0.5,3.5,0.5,1.5,TRUE,,TRUE,TRUE,TRUE,,,,TRUE,,TRUE,defensive,graphics/icons/hullsys/phase_cloak.png
+Defender Shield,defendershield,,,0.01,,,,,,,1,,1,0,TRUE,,,TRUE,,,,,,,,defensive,graphics/icons/hullsys/fortress_shield.png
+Test Phase Cloak,cphasecloak,,,,,,,,,,0.5,3.5,0.5,1.5,TRUE,,TRUE,TRUE,TRUE,,,,TRUE,,TRUE,defensive,graphics/icons/hullsys/phase_cloak.png

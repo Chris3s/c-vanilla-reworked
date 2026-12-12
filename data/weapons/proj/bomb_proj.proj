@@ -1,0 +1,49 @@
+{
+    "id":"bomb_proj",
+    "specClass":"missile",
+    "missileType":"PHASE_CHARGE",
+    "sprite":"graphics/missiles/bomb_HE.png",
+    "onFireEffect": "data.scripts.weapons.MineOnFireEffect",
+    "size":[12,16],
+    "center":[6,8],
+    "collisionRadius":16,
+    "collisionClass":"MISSILE_FF",
+    "explosionColor":[255,225,50,255],  # purely visual, will get a white additively blended core on top of this color
+    "explosionRadius":70, # purely visual
+    "armingTime":0.1,
+    "fadeTime":0.5,
+    "flameoutTime":10,
+    "engineSpec":{"turnAcc":0,
+               "turnRate":0,
+               "acc":10,
+               "dec":100,
+               "maxSpeed":20
+               },
+    "behaviorSpec":{
+            "behavior":"PROXIMITY_FUSE",
+            "range":50,
+            "vsMissiles":true,
+            "delay":0.2,
+            "explosionSpec":{
+                "duration":0.12f,
+                "radius":70,
+                "coreRadius":35,
+                "collisionClass":"PROJECTILE_FF",
+                "collisionClassByFighter":"PROJECTILE_FIGHTER",
+                "particleSizeMin":1.0,
+                "particleSizeRange":1.0,
+                "particleDuration":0.5,
+                "particleCount":5,
+                "particleColor":[255,225,50,255],
+                "explosionColor":[255,150,50,200],
+                "useDetailedExplosion":true,
+                "useDetailedExplosionColorAlpha":true,
+                "detailedExplosionRadius":70,
+                "detailedExplosionFlashRadius":120,
+                "detailedExplosionFlashDuration":0.2,
+                "detailedExplosionFlashColorFringe":[255,225,50,255],
+                "detailedExplosionFlashColorCore":[255,150,50,200],
+                "sound":"mine_explosion"
+            }
+    }
+}
