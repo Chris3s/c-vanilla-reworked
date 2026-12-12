@@ -1,0 +1,110 @@
+{
+  "hullName": "Hermes",
+  "hullId": "hermes",
+  "hullSize": "FRIGATE",
+  "spriteName": "graphics/ships/hermes/hermes_base.png",
+  "style": "MIDLINE",
+  "height": 82,
+  "width": 56,
+  "center": [28, 39],
+  "collisionRadius": 60,
+  "shieldCenter": [2, 0],
+  "shieldRadius": 57,
+  "viewOffset": 0,
+  "builtInMods": [
+    "civgrade",
+    "hiressensors"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 001",
+      "size": "SMALL",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": 69,
+      "locations": [12, 18]
+    },
+    {
+      "id": "WS 002",
+      "size": "SMALL",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": -69,
+      "locations": [12, -18]
+    },
+    {
+      "id": "WS 003",
+      "size": "SMALL",
+      "type": "UNIVERSAL",
+      "mount": "TURRET",
+      "arc": 210,
+      "angle": 180,
+      "locations": [-18, 0]
+    },
+    {
+      "id": "WS 004",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "HIDDEN",
+      "arc": 30,
+      "angle": 180,
+      "locations": [-40, 0]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-39, 10],
+      "length": 24,
+      "width": 8,
+      "angle": 180,
+      "contrailSize": 64,
+      "style": "MIDLINE"
+    },
+    {
+      "location": [-39, 0],
+      "length": 32,
+      "width": 8,
+      "angle": 180,
+      "contrailSize": 64,
+      "style": "MIDLINE"
+    },
+    {
+      "location": [-39, -10],
+      "length": 24,
+      "width": 8,
+      "angle": 180,
+      "contrailSize": 64,
+      "style": "MIDLINE"
+    },
+    {
+      "location": [-19, 23],
+      "length": 12,
+      "width": 6,
+      "angle": 150,
+      "contrailSize": 128,
+      "style": "MIDLINE"
+    },
+    {
+      "location": [-19, -23],
+      "length": 12,
+      "width": 6,
+      "angle": 210,
+      "contrailSize": 128,
+      "style": "MIDLINE"
+    }
+  ],
+  "bounds": [
+    42, 5,
+    21, 10,
+    14, 24,
+    -22, 17,
+    -37, 16,
+    -37, -15,
+    -21, -18,
+    14, -25,
+    21, -10,
+    42, -4
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "hullName": "Odyssey",
+  "hullId": "odyssey",
+  "hullSize": "CAPITAL_SHIP",
+  "spriteName": "graphics/ships/odyssey.png",
+  "style": "HIGH_TECH",
+  "height": 400,
+  "width": 168,
+  "center": [83, 177],
+  "collisionRadius": 300,
+  "shieldCenter": [14, 0],
+  "shieldRadius": 270,
+  "viewOffset": 0,
+  "builtInMods": [
+    "hiressensors",
+    "eccm"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 001",
+      "size": "LARGE",
+      "type": "SYNERGY",
+      "mount": "TURRET",
+      "arc": 190,
+      "angle": -75,
+      "locations": [86, -26]
+    },
+    {
+      "id": "WS 002",
+      "size": "LARGE",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 198,
+      "angle": 86.5,
+      "locations": [27, 39]
+    },
+    {
+      "id": "WS 003",
+      "size": "LARGE",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 150,
+      "angle": 90,
+      "locations": [-42, 27]
+    },
+    {
+      "id": "WS 004",
+      "size": "MEDIUM",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 320,
+      "angle": -4.5,
+      "locations": [172, 1]
+    },
+    {
+      "id": "WS 005",
+      "size": "MEDIUM",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": 74,
+      "locations": [136, 26]
+    },
+    {
+      "id": "WS 006",
+      "size": "MEDIUM",
+      "type": "SYNERGY",
+      "mount": "TURRET",
+      "arc": 150,
+      "angle": 250,
+      "locations": [-45, -39]
+    },
+    {
+      "id": "WS 007",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 290,
+      "angle": 0,
+      "locations": [199, 1]
+    },
+    {
+      "id": "WS 008",
+      "size": "SMALL",
+      "type": "MISSILE",
+      "mount": "HARDPOINT",
+      "arc": 5,
+      "angle": -90,
+      "locations": [160, -15]
+    },
+    {
+      "id": "WS 009",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 170,
+      "angle": -70,
+      "locations": [131, -28]
+    },
+    {
+      "id": "WS 010",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 200,
+      "angle": 80,
+      "locations": [110, 51]
+    },
+    {
+      "id": "WS 011",
+      "size": "SMALL",
+      "type": "MISSILE",
+      "mount": "HARDPOINT",
+      "arc": 5,
+      "angle": 90,
+      "locations": [63, 45]
+    },
+    {
+      "id": "WS 012",
+      "size": "SMALL",
+      "type": "MISSILE",
+      "mount": "HARDPOINT",
+      "arc": 5,
+      "angle": -90,
+      "locations": [39, -21]
+    },
+    {
+      "id": "WS 013",
+      "size": "SMALL",
+      "type": "MISSILE",
+      "mount": "HARDPOINT",
+      "arc": 5,
+      "angle": 90,
+      "locations": [-7, 40]
+    },
+    {
+      "id": "WS 014",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 210,
+      "angle": -90,
+      "locations": [-10, -69]
+    },
+    {
+      "id": "WS 015",
+      "size": "SMALL",
+      "type": "MISSILE",
+      "mount": "HARDPOINT",
+      "arc": 5,
+      "angle": -90,
+      "locations": [-87, -41]
+    },
+    {
+      "id": "WS 016",
+      "size": "SMALL",
+      "type": "MISSILE",
+      "mount": "HARDPOINT",
+      "arc": 5,
+      "angle": 90,
+      "locations": [-87, 41]
+    },
+    {
+      "id": "WS 017",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 200,
+      "angle": 125,
+      "locations": [-122, 35]
+    },
+    {
+      "id": "WS 018",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 200,
+      "angle": -125,
+      "locations": [-122, -35]
+    },
+    {
+      "id": "WS 019",
+      "size": "LARGE",
+      "type": "LAUNCH_BAY",
+      "mount": "HIDDEN",
+      "arc": 90,
+      "angle": -45,
+      "locations": [
+        24, -34,
+        15, -47,
+        0, -34,
+        0, -51
+      ]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-172, 23],
+      "length": 90,
+      "width": 22,
+      "angle": 180,
+      "contrailSize": 64,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-172, 12],
+      "length": 110,
+      "width": 22,
+      "angle": 180,
+      "contrailSize": 64,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-174, 0],
+      "length": 70,
+      "width": 16,
+      "angle": 180,
+      "contrailSize": 64,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-172, -11],
+      "length": 110,
+      "width": 22,
+      "angle": 180,
+      "contrailSize": 64,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-172, -22],
+      "length": 90,
+      "width": 22,
+      "angle": 180,
+      "contrailSize": 64,
+      "style": "HIGH_TECH"
+    }
+  ],
+  "bounds": [
+    216, 2,
+    178, 23,
+    140, 53,
+    122, 51,
+    112, 62,
+    96, 51,
+    53, 57,
+    29, 72,
+    -15, 51,
+    -48, 63,
+    -78, 45,
+    -117, 46,
+    -123, 73,
+    -171, 58,
+    -158, 36,
+    -168, 27,
+    -169, -25,
+    -157, -37,
+    -171, -52,
+    -122, -71,
+    -113, -47,
+    -74, -46,
+    -50, -63,
+    -26, -65,
+    -11, -80,
+    6, -63,
+    47, -51,
+    59, -35,
+    84, -52,
+    115, -32,
+    139, -35,
+    150, -21,
+    166, -27,
+    178, -19
+  ]
+}

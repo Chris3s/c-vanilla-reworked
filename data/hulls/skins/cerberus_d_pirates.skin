@@ -1,0 +1,21 @@
+{
+	"baseHullId":"cerberus",
+	"skinHullId":"cerberus_d_pirates",
+	"hullName":"Cerberus (P)",
+	"descriptionId":"cerberus",
+	"descriptionPrefix":"This ship has been heavily modified - and poorly maintained - by its pirate crew.",
+	"tags":["pirate_bp"],
+	"tech":"Pirate",
+	"spriteName":"graphics/ships/cerberus/cerberus_pirates.png",
+	"removeWeaponSlots":[],
+	"removeEngineSlots":[],
+	"removeBuiltInMods":[],
+	"removeBuiltInWeapons":[],
+	"builtInMods":[],
+	"weaponSlotChanges":{
+		"WS 003":{
+			"type":"COMPOSITE"
+		},
+	},
+	"builtInWeapons":{}
+}

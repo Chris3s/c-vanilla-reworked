@@ -1,0 +1,263 @@
+{
+  "hullName": "Atlas Mk.II",
+  "hullId": "atlas2",
+  "hullSize": "CAPITAL_SHIP",
+  "spriteName": "graphics/ships/atlas/atlas_mk2_base.png",
+  "style": "MIDLINE",
+  "height": 390,
+  "width": 200,
+  "center": [100, 106],
+  "collisionRadius": 330,
+  "shieldCenter": [85, 1],
+  "shieldRadius": 230,
+  "viewOffset": 0,
+  "builtInMods": [
+    "civgrade",
+    "rugged",
+    "hbi",
+    "unstable_injector"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 001",
+      "size": "SMALL",
+      "type": "BALLISTIC",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": 120,
+      "locations": [-42, 82]
+    },
+    {
+      "id": "WS 002",
+      "size": "SMALL",
+      "type": "BALLISTIC",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": 240,
+      "locations": [-42, -82]
+    },
+    {
+      "id": "WS 005",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "HIDDEN",
+      "arc": 5,
+      "angle": 0,
+      "locations": [267, 0]
+    },
+    {
+      "id": "WS 006",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "HIDDEN",
+      "arc": 5,
+      "angle": 140,
+      "locations": [-89, 55]
+    },
+    {
+      "id": "WS 007",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "HIDDEN",
+      "arc": 5,
+      "angle": 220,
+      "locations": [-91, -53]
+    },
+    {
+      "id": "WS 008",
+      "size": "LARGE",
+      "type": "BALLISTIC",
+      "mount": "HARDPOINT",
+      "arc": 90,
+      "angle": 0,
+      "locations": [205, 58]
+    },
+    {
+      "id": "WS 009",
+      "size": "LARGE",
+      "type": "BALLISTIC",
+      "mount": "HARDPOINT",
+      "arc": 90,
+      "angle": -0,
+      "locations": [205, -58]
+    },
+    {
+      "id": "WS 010",
+      "size": "SMALL",
+      "type": "BALLISTIC",
+      "mount": "TURRET",
+      "arc": 190,
+      "angle": 30,
+      "locations": [252, 35]
+    },
+    {
+      "id": "WS 011",
+      "size": "SMALL",
+      "type": "BALLISTIC",
+      "mount": "TURRET",
+      "arc": 190,
+      "angle": -30,
+      "locations": [252, -35]
+    },
+    {
+      "id": "WS 012",
+      "size": "LARGE",
+      "type": "MISSILE",
+      "mount": "HARDPOINT",
+      "arc": 8,
+      "angle": 45,
+      "locations": [27, 64]
+    },
+    {
+      "id": "WS 013",
+      "size": "LARGE",
+      "type": "MISSILE",
+      "mount": "HARDPOINT",
+      "arc": 8,
+      "angle": -45,
+      "locations": [27, -65]
+    },
+    {
+      "id": "WS 014",
+      "size": "MEDIUM",
+      "type": "COMPOSITE",
+      "mount": "HARDPOINT",
+      "arc": 136,
+      "angle": 90,
+      "locations": [145, 61]
+    },
+    {
+      "id": "WS 015",
+      "size": "MEDIUM",
+      "type": "COMPOSITE",
+      "mount": "HARDPOINT",
+      "arc": 136,
+      "angle": 90,
+      "locations": [111, 61]
+    },
+    {
+      "id": "WS 017",
+      "size": "MEDIUM",
+      "type": "COMPOSITE",
+      "mount": "HARDPOINT",
+      "arc": 136,
+      "angle": -90,
+      "locations": [145, -60]
+    },
+    {
+      "id": "WS 018",
+      "size": "MEDIUM",
+      "type": "COMPOSITE",
+      "mount": "HARDPOINT",
+      "arc": 136,
+      "angle": -90,
+      "locations": [111, -60]
+    },
+    {
+      "id": "WS 020",
+      "size": "SMALL",
+      "type": "BALLISTIC",
+      "mount": "TURRET",
+      "arc": 160,
+      "angle": 80,
+      "locations": [-12, 82]
+    },
+    {
+      "id": "WS 021",
+      "size": "SMALL",
+      "type": "BALLISTIC",
+      "mount": "TURRET",
+      "arc": 160,
+      "angle": -80,
+      "locations": [-12, -82]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-98, 45],
+      "length": 32,
+      "width": 8,
+      "angle": 180,
+      "contrailSize": 64,
+      "style": "MIDLINE"
+    },
+    {
+      "location": [-102, 34],
+      "length": 48,
+      "width": 12,
+      "angle": 180,
+      "contrailSize": 64,
+      "style": "MIDLINE"
+    },
+    {
+      "location": [-103, 17],
+      "length": 48,
+      "width": 12,
+      "angle": 180,
+      "contrailSize": 64,
+      "style": "MIDLINE"
+    },
+    {
+      "location": [-106, 0],
+      "length": 96,
+      "width": 24,
+      "angle": 180,
+      "contrailSize": 64,
+      "style": "MIDLINE"
+    },
+    {
+      "location": [-103, -17],
+      "length": 48,
+      "width": 12,
+      "angle": 180,
+      "contrailSize": 64,
+      "style": "MIDLINE"
+    },
+    {
+      "location": [-102, -32],
+      "length": 48,
+      "width": 12,
+      "angle": 180,
+      "contrailSize": 64,
+      "style": "MIDLINE"
+    },
+    {
+      "location": [-98, -43],
+      "length": 32,
+      "width": 8,
+      "angle": 180,
+      "contrailSize": 64,
+      "style": "MIDLINE"
+    }
+  ],
+  "bounds": [
+    267, 18,
+    237, 63,
+    196, 79,
+    172, 44,
+    152, 66,
+    81, 53,
+    40, 51,
+    36, 83,
+    -1, 63,
+    -3, 90,
+    -48, 90,
+    -48, 54,
+    -85, 56,
+    -98, 38,
+    -98, -37,
+    -83, -55,
+    -47, -52,
+    -47, -90,
+    -4, -89,
+    0, -62,
+    36, -85,
+    44, -51,
+    70, -49,
+    153, -62,
+    173, -43,
+    195, -78,
+    239, -60,
+    267, -20
+  ]
+}

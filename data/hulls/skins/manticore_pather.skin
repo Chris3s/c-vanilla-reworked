@@ -1,0 +1,36 @@
+{
+	"baseHullId":"manticore",
+	"skinHullId":"manticore_luddic_path",
+	"hullName":"Manticore (LP)",
+	"descriptionId":"manticore",
+	"descriptionPrefix":"Fanatics of the Luddic Path have crudely modified this ship, overloading the engines and power systems then replacing the original ballistic turret mount with a massive missile launcher, the better to execute bold alpha-strikes upon capital ships and cruisers.",
+	"tags":["rare_bp"],
+	"tech":"Luddic Path",
+	"parts/dmod":6,
+    "suppliesToRecover":14,
+    "suppliesPerMonth":14,
+	"spriteName":"graphics/ships/manticore/manticore_pather.png",
+	"removeWeaponSlots":[],
+	"removeEngineSlots":[], 		# indices, as engine slots have no id in the .ship file
+	"removeBuiltInMods":["ballistic_rangefinder", "escort_package"], 		# hullmod ids
+	"removeBuiltInWeapons":[], 		# weapon slot ids
+	"builtInMods":["safetyoverrides","ill_advised"],
+    "weaponSlotChanges":{
+    		"WS 001":{
+            "type": "COMPOSITE"
+            },
+            "WS 002":{
+            "type": "COMPOSITE"
+            },
+            "WS 003":{
+            "type": "COMPOSITE"
+            },
+    		"WS 004":{
+    		"type": "BALLISTIC"
+    		},
+    		"WS 005":{
+    		"type": "BALLISTIC"
+    		},
+    	},
+    },
+}

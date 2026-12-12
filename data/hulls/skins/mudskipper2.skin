@@ -1,0 +1,32 @@
+{
+	"baseHullId":"mudskipper",
+	"skinHullId":"mudskipper2",
+	"hullName":"Mudskipper Mk.II",
+	"hullDesignation":"Frigate",
+	#"systemId":"",
+	"descriptionPrefix":"A series of ill-advised modifications have been made to militarize this normally-harmless hull. Whether it's more dangerous to its crew or its enemies remains a point of contention at dockside bars, but these modification are often favored by pirates seeking to create the impression of overwhelming firepower.",
+	"tags":["pirate_bp"],
+	"tech":"Pirate",
+	"spriteName":"graphics/ships/mudskipper/mudskipper2.png",
+	"baseValueMult":1.5,
+	"ordnancePoints":45,
+	"fleetPoints":5,
+    "suppliesToRecover":5,
+    "suppliesPerMonth":5,
+	"removeHints":[CIVILIAN],
+	#"addHints":[],
+	"removeWeaponSlots":["WS 003"], 	# ids
+	"removeEngineSlots":[], 			# indices, as engine slots have no id in the .ship file
+	#"removeBuiltInMods":["civgrade"], 	# hullmod ids
+	"removeBuiltInWeapons":[], 			# weapon slot ids
+	"builtInMods":["ill_advised", "c_comp_storage", "comp_storage", "hbi"],
+	"builtInWeapons":{
+    },
+    "weaponSlotChanges":{
+		"WS 002":{
+            "mount": "HARDPOINT",
+            "size": "LARGE",
+            "type": "BALLISTIC"
+		}	
+	},
+}

@@ -1,0 +1,21 @@
+{
+	"baseHullId":"kite",
+	"skinHullId":"kite_pirates",
+	"hullName":"Kite (P)",
+	"descriptionId":"kite",  # optional
+	"descriptionPrefix":"This ship has been heavily modified - and poorly maintained - by its pirate crew.",
+	"tags":["pirate_bp"],
+	"tech":"Pirate",
+	"maxSpeed":160,
+	"maxBurn":13,
+	"spriteName":"graphics/ships/aeroshuttle/aeroshuttle_pirates.png",
+	"removeHints":[CIVILIAN],
+	"addHints":[],	
+	"removeWeaponSlots":[], 		# ids
+	"removeEngineSlots":[], 		# indices, as engine slots have no id in the .ship file
+	"removeBuiltInMods":[], 		# hullmod ids
+	"removeBuiltInWeapons":[], 		# weapon slot ids
+	"builtInMods":["faulty_grid"],
+	"builtInWeapons":{
+    },
+}
