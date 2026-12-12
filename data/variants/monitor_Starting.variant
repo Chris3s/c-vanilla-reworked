@@ -1,0 +1,41 @@
+{
+  "variantId": "monitor_Starting",
+  "hullId": "monitor",
+  "displayName": "Custom",
+  "goalVariant": false,
+  "fluxCapacitors": 3,
+  "fluxVents": 10,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "stabilizedshieldemitter",
+    "hardenedshieldemitter",
+    "extendedshieldemitter"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "heavymg",
+        "WS 002": "flak"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 003": "ioncannon"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 004": "swarmer"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": []
+}

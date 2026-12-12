@@ -1,0 +1,82 @@
+{
+  "variantId": "odyssey_Balanced",
+  "hullId": "odyssey",
+  "displayName": "Balanced",
+  "goalVariant": true,
+  "fluxCapacitors": 16,
+  "fluxVents": 47,
+  "quality": 1,
+  "permaMods": [],
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "hiressensors",
+    "fluxbreakers"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 011": "atropos_single",
+        "WS 013": "atropos_single",
+        "WS 016": "atropos_single"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "ALTERNATING",
+      "weapons": {
+        "WS 002": "tachyonlance",
+        "WS 003": "tachyonlance"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 004": "ionbeam",
+        "WS 005": "gravitonbeam",
+        "WS 007": "taclaser"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {}
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 009": "lrpdlaser",
+        "WS 010": "pdburst",
+        "WS 014": "lrpdlaser",
+        "WS 017": "lrpdlaser",
+        "WS 018": "lrpdlaser"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 008": "swarmer",
+        "WS 012": "swarmer",
+        "WS 015": "swarmer"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "pilum_large",
+        "WS 006": "pilum"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": [
+    "xyphos_wing",
+    "sarissa_wing"
+  ]
+}

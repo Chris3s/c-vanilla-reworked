@@ -1,0 +1,66 @@
+{
+  "variantId": "colossus3_Pirate",
+  "hullId": "colossus3",
+  "displayName": "Pirate",
+  "goalVariant": true,
+  "fluxCapacitors": 1,
+  "fluxVents": 8,
+  "quality": 1,
+  "permaMods": [],
+  "hullMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "ALTERNATING",
+      "weapons": {
+        "WS 001": "atropos_single",
+        "WS 003": "atropos_single"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 002": "swarmer",
+        "WS 004": "swarmer"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 009": "heatseeker"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 010": "heatseeker"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 011": "lightdualmg",
+        "WS 012": "lightdualmg"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "ALTERNATING",
+      "weapons": {
+        "WS 013": "lightac",
+        "WS 014": "lightac",
+        "WS 015": "lightac",
+        "WS 016": "lightac"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": [
+    "talon_wing",
+    "piranha_wing"
+  ]
+}

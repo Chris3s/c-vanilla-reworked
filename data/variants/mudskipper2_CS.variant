@@ -1,0 +1,19 @@
+{
+    "displayName": "Close Support",
+    "fluxCapacitors": 9,
+    "fluxVents": 10,
+    "hullId": "mudskipper2",
+    "hullMods": [
+        "targetingunit",
+        "frontshield",
+        "fluxbreakers"
+    ],
+    "permaMods": [],
+    "sMods": [],
+    "variantId": "mudskipper2_CS",
+    "weaponGroups": [{
+        "autofire": false,
+        "mode": "LINKED",
+        "weapons": {"WS 002": "gauss"}
+    }]
+}
