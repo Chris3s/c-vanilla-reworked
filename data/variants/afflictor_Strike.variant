@@ -1,7 +1,7 @@
 {
     "displayName": "Strike",
     "fluxCapacitors": 10,
-    "fluxVents": 5,
+    "fluxVents": 4,
     "goalVariant": true,
     "hullId": "afflictor",
     "hullMods": [
