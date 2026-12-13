@@ -184,6 +184,8 @@
         "data/variants/fighters/spark_Interceptor.variant",
         "data/variants/fighters/wasp_Interceptor.variant",
         "data/hulls/talon.ship",
+        "data/hulls/mining_drone.ship",
+        "data/variants/fighters/mining_drone_Standard.variant",
         "data/shipsystems/microburn.system",
         "data/shipsystems/fastmissileracks.system",
         "data/shipsystems/phasecloak.system",
