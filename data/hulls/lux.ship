@@ -41,6 +41,15 @@
       "arc": 4,
       "angle": 0,
       "locations": [12, -3]
+    },
+    {
+       "id": "WS TURRET",
+       "mount": "HIDDEN",
+       "size": "SMALL",
+       "type": "SYNERGY",
+       "angle": 0,
+       "arc": 120,
+       "locations": [12, 0],
     }
   ],
   "engineSlots": [
