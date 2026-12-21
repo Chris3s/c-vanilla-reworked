@@ -45,6 +45,7 @@ public class ConvertedHangar extends BaseHullMod {
 		float cost = 0;
 		for (String wingId : getFighterWings(stats)) {
 			FighterWingSpecAPI spec = Global.getSettings().getFighterWingSpec(wingId);
+			if (spec == null) continue;
 			cost += spec.getOpCost(stats);
 		}
 		return cost;
@@ -288,6 +289,7 @@ public class ConvertedHangar extends BaseHullMod {
 
 				for (String wingId : getFighterWings(stats)) {
 					FighterWingSpecAPI spec = Global.getSettings().getFighterWingSpec(wingId);
+					if (spec == null) continue;
 					float refitPortion = spec.getRefitTime() *
 							ship.getMutableStats().getDynamic().getValue(Stats.FIGHTER_REARM_TIME_EXTRA_FRACTION_OF_BASE_REFIT_TIME_MOD, 0f);
 
