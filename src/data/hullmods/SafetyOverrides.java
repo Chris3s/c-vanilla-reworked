@@ -54,21 +54,26 @@ public class SafetyOverrides extends BaseHullMod {
 
 	@Override
 	public void applyEffectsBeforeShipCreation(HullSize hullSize, MutableShipStatsAPI stats, String id) {
-		stats.getMaxSpeed().modifyFlat(id, speed.get(hullSize));
-		stats.getAcceleration().modifyFlat(id, speed.get(hullSize) * 2f);
-		stats.getDeceleration().modifyFlat(id, speed.get(hullSize) * 2f);
+		float spd = speed.containsKey(hullSize) ? speed.get(hullSize) : 0f;
+		float flux = fluxDissipation.containsKey(hullSize) ? fluxDissipation.get(hullSize) : 1f;
+		float range = rangeThreshold.containsKey(hullSize) ? rangeThreshold.get(hullSize) : 0f;
+		float crew = minCrew.containsKey(hullSize) ? minCrew.get(hullSize) : 1f;
+
+		stats.getMaxSpeed().modifyFlat(id, spd);
+		stats.getAcceleration().modifyFlat(id, spd * 2f);
+		stats.getDeceleration().modifyFlat(id, spd * 2f);
 		stats.getZeroFluxMinimumFluxLevel().modifyFlat(id, 2f);
 
-		stats.getFluxDissipation().modifyMult(id, fluxDissipation.get(hullSize));
+		stats.getFluxDissipation().modifyMult(id, flux);
 		stats.getPeakCRDuration().modifyMult(id, PEAK_MULT);
 		stats.getVentRateMult().modifyMult(id, 0f);
 
-		stats.getWeaponRangeThreshold().modifyFlat(id, rangeThreshold.get(hullSize));
+		stats.getWeaponRangeThreshold().modifyFlat(id, range);
 		stats.getWeaponRangeMultPastThreshold().modifyMult(id, RANGE_MULT);
 
 		//stats.getFuelUseMod().modifyPercent(id, FUEL_USE_PERCENT);
 		stats.getMaxBurnLevel().modifyFlat(id, BURN_LEVEL_BONUS);
-		stats.getMinCrewMod().modifyMult(id, minCrew.get(hullSize));
+		stats.getMinCrewMod().modifyMult(id, crew);
 	}
 
 	// 1. Tell Starsector NOT to print the automatic description from hull_mods.csv
@@ -90,7 +95,7 @@ public class SafetyOverrides extends BaseHullMod {
 							+ "(depending on ship size) and allows zero-flux engine boost at any flux level. "
 							+ "The flux dissipation rate is increased by %s/%s/%s/%s.",
 					opad, h,
-					"50", "30", "20", "10",
+					"50", "35", "20", "10",
 					"2x", "1.9x", "1.75x", "1.5x"
 			);
 
